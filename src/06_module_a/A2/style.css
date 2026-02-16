@@ -1,0 +1,20 @@
+body{
+    background: url("./images/1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    transition: all 1s linear;
+    background-color: #ffd90042;
+
+}
+
+.night{
+    background-color: #1a1a1a;
+}
+
+img{
+    transition: all 1.5s linear;
+}
